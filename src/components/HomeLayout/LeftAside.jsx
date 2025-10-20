@@ -1,0 +1,14 @@
+import React, { Suspense } from 'react';
+import Categories from '../Categories';
+
+const LeftAside = () => {
+  return (
+    <div className=''>
+    <Suspense fallback={<span className="loading loading-spinner loading-xl"></span>}>
+       <Categories/>
+    </Suspense>
+    </div>
+  );
+};
+
+export default LeftAside;
